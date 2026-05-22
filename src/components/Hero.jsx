@@ -24,8 +24,8 @@ const Hero = () => {
           </h1>
 
           <div className="text-xl md:text-4xl font-bold mb-8 md:mb-12 min-h-[3rem] md:min-h-[4rem] flex flex-wrap justify-center lg:justify-start items-center gap-x-2">
-            <span className="text-slate-400 whitespace-nowrap">I build</span>
-            <span className="text-white bg-white/5 px-4 py-1.5 rounded-xl border border-white/10 shadow-premium inline-block">
+            <span className="text-slate-500 dark:text-slate-400 whitespace-nowrap">I build</span>
+            <span className="text-slate-800 dark:text-white bg-violet-50 dark:bg-white/5 px-4 py-1.5 rounded-xl border border-violet-200 dark:border-white/10 shadow-premium inline-block">
               <Typewriter
                 words={['Modern UI', 'Animated UX', 'Scalable Apps']}
                 loop={0}
@@ -38,9 +38,9 @@ const Hero = () => {
             </span>
           </div>
 
-          <p className="text-slate-400 text-lg md:text-xl mb-10 md:mb-16 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          <p className="text-slate-500 dark:text-slate-400 text-lg md:text-xl mb-10 md:mb-16 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
             Crafting visually stunning and highly interactive web experiences
-            with a focus on performance and <span className="text-white font-semibold">premium aesthetics</span>.
+            with a focus on performance and <span className="text-slate-900 dark:text-white font-semibold">premium aesthetics</span>.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center lg:justify-start">
@@ -76,7 +76,7 @@ const Hero = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ y: -8, scale: 1.1 }}
-                className="p-4 bg-white/5 rounded-2xl border border-white/10 text-slate-400 hover:text-primary-light hover:border-primary/30 transition-all shadow-premium"
+                className="p-4 bg-slate-100 dark:bg-white/5 rounded-2xl border border-slate-200 dark:border-white/10 text-slate-500 dark:text-slate-400 hover:text-violet-600 dark:hover:text-primary-light hover:border-violet-300 dark:hover:border-primary/30 transition-all shadow-premium"
               >
                 <Icon size={24} />
               </motion.a>
@@ -94,10 +94,10 @@ const Hero = () => {
           className="relative group"
         >
           {/* Decorative Orbs */}
-          <div className="absolute -top-10 -right-10 w-32 md:w-64 h-32 md:h-64 bg-primary/20 rounded-full blur-[80px] md:blur-[120px] animate-pulse" />
-          <div className="absolute -bottom-10 -left-10 w-32 md:w-64 h-32 md:h-64 bg-accent/20 rounded-full blur-[80px] md:blur-[120px] animate-pulse delay-700" />
+          <div className="absolute -top-10 -right-10 w-32 md:w-64 h-32 md:h-64 bg-primary/20 dark:bg-primary/20 rounded-full blur-[80px] md:blur-[120px] animate-pulse" />
+          <div className="absolute -bottom-10 -left-10 w-32 md:w-64 h-32 md:h-64 bg-accent/20 dark:bg-accent/20 rounded-full blur-[80px] md:blur-[120px] animate-pulse delay-700" />
 
-          <div className="relative z-10 w-full aspect-square md:aspect-[4/5] lg:aspect-square overflow-hidden rounded-[2.5rem] md:rounded-[4rem] shadow-premium border border-white/10 bg-dark-card">
+          <div className="relative z-10 w-full aspect-square md:aspect-[4/5] lg:aspect-square overflow-hidden rounded-[2.5rem] md:rounded-[4rem] shadow-premium border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-dark-card">
             <motion.img
               src="/photo_2026-04-29_21-03-51.jpg"
               alt="Sam Bath - Frontend Developer"
@@ -115,15 +115,15 @@ const Hero = () => {
           <motion.div
             animate={{ y: [0, 15, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute -bottom-6 -right-4 md:bottom-12 md:-right-8 z-20 bg-dark-card backdrop-blur-2xl border border-white/10 p-5 md:p-8 rounded-[2rem] shadow-premium-hover scale-90 md:scale-100"
+            className="absolute -bottom-6 -right-4 md:bottom-12 md:-right-8 z-20 bg-white dark:bg-dark-card backdrop-blur-2xl border border-slate-200 dark:border-white/10 p-5 md:p-8 rounded-[2rem] shadow-premium-hover scale-90 md:scale-100"
           >
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 md:w-16 md:h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary animate-spinSlow">
                 <Sparkles size={24} className="md:w-8 md:h-8" />
               </div>
               <div>
-                <p className="text-[10px] md:text-sm text-slate-400 font-black tracking-widest uppercase mb-1">Experience</p>
-                <p className="text-xl md:text-3xl font-black text-white">2+ YEARS</p>
+                <p className="text-[10px] md:text-sm text-slate-500 dark:text-slate-400 font-black tracking-widest uppercase mb-1">Experience</p>
+                <p className="text-xl md:text-3xl font-black text-slate-900 dark:text-white">2+ YEARS</p>
               </div>
             </div>
           </motion.div>
